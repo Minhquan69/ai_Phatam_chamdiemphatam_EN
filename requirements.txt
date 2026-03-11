@@ -1,0 +1,37 @@
+# FastAPI server
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+python-dotenv
+
+# TTS
+gTTS
+
+# Speech recognition
+transformers
+torch
+torchaudio
+datasets
+
+# Forced alignment
+ctc-segmentation
+
+# Pronunciation scoring
+jiwer
+phonemizer
+g2p-en
+
+# Audio processing
+librosa
+soundfile
+numpy
+scipy
+
+# utilities
+tqdm
+requests
+
+phonemizer
+g2p-en
+ctc-segmentation
